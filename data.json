@@ -1,245 +1,250 @@
 {
-  "generatedAt": "2026-11-30T04:25:56.652Z",
+  "generatedAt": "2026-12-01T04:30:54.844Z",
   "user": "ashfordeOU",
   "createdAt": "2025-10-08T12:45:20Z",
-  "contributions": 103805,
-  "private": 91367,
-  "public": 12438,
-  "commits": 12159,
-  "prs": 252,
-  "activeDays": 282,
-  "spanDays": 366,
-  "streak": 114,
+  "contributions": 105386,
+  "private": 92879,
+  "public": 12507,
+  "commits": 12223,
+  "prs": 257,
+  "activeDays": 283,
+  "spanDays": 367,
+  "streak": 115,
   "peakDay": 4619,
   "repos": 86,
   "publicRepos": 13,
-  "sourceMB": 1336.3,
-  "languages": 45,
+  "sourceMB": 1340,
+  "languages": 46,
   "langs": [
     {
       "name": "HTML",
-      "bytes": 376190425,
-      "pct": 28.15231480842991
+      "bytes": 376254691,
+      "pct": 28.07875381726272
     },
     {
       "name": "Python",
-      "bytes": 296701687,
-      "pct": 22.203753050376644
+      "bytes": 296786806,
+      "pct": 22.148305021094636
     },
     {
       "name": "TypeScript",
       "bytes": 244202749,
-      "pct": 18.274980462174156
+      "pct": 18.22411529925563
     },
     {
       "name": "Fluent",
-      "bytes": 161777248,
-      "pct": 12.106645230370864
+      "bytes": 161948919,
+      "pct": 12.085759822653802
     },
     {
       "name": "JavaScript",
-      "bytes": 103689769,
-      "pct": 7.759652626196897
+      "bytes": 103690089,
+      "pct": 7.738078891675695
     },
     {
       "name": "Rust",
-      "bytes": 55968784,
-      "pct": 4.188439476132373
+      "bytes": 59363063,
+      "pct": 4.430086512371635
     },
     {
       "name": "Swift",
       "bytes": 29311172,
-      "pct": 2.1935096874090725
+      "pct": 2.1874044427088464
     },
     {
       "name": "Java",
       "bytes": 17230503,
-      "pct": 1.2894494716700884
+      "pct": 1.2858605180409743
     },
     {
       "name": "Kotlin",
       "bytes": 14880639,
-      "pct": 1.11359674738824
+      "pct": 1.1104972485899411
     },
     {
       "name": "CSS",
       "bytes": 11673405,
-      "pct": 0.8735825013257574
+      "pct": 0.8711510395606037
     },
     {
       "name": "C#",
       "bytes": 6703859,
-      "pct": 0.5016851478857447
+      "pct": 0.5002887963638466
     },
     {
       "name": "C",
       "bytes": 4492404,
-      "pct": 0.3361902995129389
+      "pct": 0.3352545735135733
     },
     {
       "name": "Shell",
-      "bytes": 4372375,
-      "pct": 0.3272078960024268
+      "bytes": 4384101,
+      "pct": 0.327172246974099
     },
     {
       "name": "HCL",
       "bytes": 2651225,
-      "pct": 0.19840515831305272
+      "pct": 0.1978529327868828
     },
     {
       "name": "TeX",
       "bytes": 2439342,
-      "pct": 0.18254883523264856
+      "pct": 0.1820407429660705
     },
     {
       "name": "PLpgSQL",
       "bytes": 1579101,
-      "pct": 0.11817246137061166
+      "pct": 0.11784354930897958
     },
     {
       "name": "MATLAB",
       "bytes": 359435,
-      "pct": 0.02689841793067435
+      "pct": 0.02682355096087779
     },
     {
       "name": "BibTeX Style",
       "bytes": 312972,
-      "pct": 0.023421346437044285
+      "pct": 0.023356157278305794
     },
     {
       "name": "MDX",
       "bytes": 309146,
-      "pct": 0.02313502666572886
+      "pct": 0.023070634427230306
     },
     {
       "name": "Astro",
       "bytes": 303178,
-      "pct": 0.02268840973023214
+      "pct": 0.02262526057066509
     },
     {
       "name": "C++",
       "bytes": 264409,
-      "pct": 0.01978712086088354
+      "pct": 0.019732046923685048
     },
     {
       "name": "Dockerfile",
       "bytes": 182134,
-      "pct": 0.013630048413163554
+      "pct": 0.013592111593774995
     },
     {
       "name": "Makefile",
       "bytes": 154010,
-      "pct": 0.011525381071690727
+      "pct": 0.01149330222010875
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 142460,
-      "pct": 0.010661033617771971
+      "pct": 0.010631360523840611
     },
     {
       "name": "Go Template",
       "bytes": 101988,
-      "pct": 0.007632300271018726
+      "pct": 0.007611057118527701
     },
     {
       "name": "PowerShell",
       "bytes": 67747,
-      "pct": 0.005069865537717238
+      "pct": 0.005055754467279446
     },
     {
       "name": "Go",
       "bytes": 53058,
-      "pct": 0.003970610148053806
+      "pct": 0.0039595586597917665
     },
     {
       "name": "Jinja",
       "bytes": 40813,
-      "pct": 0.0030542521763451316
+      "pct": 0.00304575120777416
     },
     {
       "name": "CMake",
       "bytes": 37496,
-      "pct": 0.0028060235612240476
+      "pct": 0.002798213492923821
     },
     {
       "name": "Ruby",
       "bytes": 18028,
-      "pct": 0.001349130380887218
+      "pct": 0.0013453753160451954
     },
     {
       "name": "Roff",
       "bytes": 17917,
-      "pct": 0.0013408236650963104
+      "pct": 0.0013370917205226185
     },
     {
       "name": "Lua",
       "bytes": 7303,
-      "pct": 0.0005465220308198
+      "pct": 0.0005450008837962093
     },
     {
       "name": "Mako",
       "bytes": 4368,
-      "pct": 0.0003268804916638212
+      "pct": 0.0003259706778614052
     },
     {
       "name": "Julia",
       "bytes": 4212,
-      "pct": 0.0003152061883901133
+      "pct": 0.0003143288679377836
     },
     {
       "name": "Emacs Lisp",
       "bytes": 3984,
-      "pct": 0.0002981437451439248
+      "pct": 0.00029731391497249046
     },
     {
       "name": "Dart",
       "bytes": 2964,
-      "pct": 0.0002218117622004501
+      "pct": 0.0002211943885488107
     },
     {
       "name": "Haskell",
       "bytes": 2504,
-      "pct": 0.0001873875345984909
+      "pct": 0.0001868659746714649
     },
     {
       "name": "Elixir",
       "bytes": 2346,
-      "pct": 0.00017556356076999188
+      "pct": 0.00017507491077446352
     },
     {
       "name": "NSIS",
       "bytes": 2298,
-      "pct": 0.00017197146745500484
+      "pct": 0.00017149281541334918
     },
     {
       "name": "Smarty",
       "bytes": 2278,
-      "pct": 0.00017047476190709356
+      "pct": 0.00017000027567955152
+    },
+    {
+      "name": "Wolfram Language",
+      "bytes": 2265,
+      "pct": 0.00016903012485258305
     },
     {
       "name": "Vim Script",
       "bytes": 2239,
-      "pct": 0.00016755618608866658
+      "pct": 0.00016708982319864612
     },
     {
       "name": "Nix",
       "bytes": 1744,
-      "pct": 0.00013051272377786268
+      "pct": 0.00013014946478715446
     },
     {
       "name": "Tcl",
       "bytes": 1619,
-      "pct": 0.00012115831410341723
+      "pct": 0.0001208210914509192
     },
     {
       "name": "Fortran",
       "bytes": 497,
-      "pct": 0.00003719313286559504
+      "pct": 0.000037089612384871426
     },
     {
       "name": "Standard ML",
       "bytes": 347,
-      "pct": 0.00002596784125626052
+      "pct": 0.000025895564381389105
     }
   ],
   "days": [
@@ -1701,11 +1706,15 @@
     },
     {
       "date": "2026-11-29",
-      "contributionCount": 1108
+      "contributionCount": 1121
     },
     {
       "date": "2026-11-30",
-      "contributionCount": 291
+      "contributionCount": 1507
+    },
+    {
+      "date": "2026-12-01",
+      "contributionCount": 352
     }
   ],
   "products": [
@@ -1722,7 +1731,7 @@
     {
       "name": "aero-agent-skills",
       "desc": "🚀 The aerospace knowledge layer for AI agents — 3200 verified skills in 86 installable packs across 12 engineering families, mapped to 30 standards (ECSS · DO-178C · NASA) and proven by a 1754-task deterministic gate battery. AgentSkills.io format · Apache-2.0 · by Ashforde OÜ",
-      "stars": 10,
+      "stars": 11,
       "forks": 0,
       "lang": "Python",
       "license": "Apache-2.0",
