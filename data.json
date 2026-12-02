@@ -1,250 +1,255 @@
 {
-  "generatedAt": "2026-12-01T04:30:54.844Z",
+  "generatedAt": "2026-12-02T04:30:56.201Z",
   "user": "ashfordeOU",
   "createdAt": "2025-10-08T12:45:20Z",
-  "contributions": 105386,
-  "private": 92879,
-  "public": 12507,
-  "commits": 12223,
-  "prs": 257,
-  "activeDays": 283,
-  "spanDays": 367,
-  "streak": 115,
+  "contributions": 107248,
+  "private": 94682,
+  "public": 12566,
+  "commits": 12275,
+  "prs": 264,
+  "activeDays": 284,
+  "spanDays": 368,
+  "streak": 116,
   "peakDay": 4619,
   "repos": 86,
   "publicRepos": 13,
-  "sourceMB": 1340,
-  "languages": 46,
+  "sourceMB": 1343.8,
+  "languages": 47,
   "langs": [
     {
       "name": "HTML",
-      "bytes": 376254691,
-      "pct": 28.07875381726272
+      "bytes": 376370802,
+      "pct": 28.00827152886585
     },
     {
       "name": "Python",
-      "bytes": 296786806,
-      "pct": 22.148305021094636
+      "bytes": 297086737,
+      "pct": 22.10821337177148
     },
     {
       "name": "TypeScript",
-      "bytes": 244202749,
-      "pct": 18.22411529925563
+      "bytes": 244211954,
+      "pct": 18.173446722965764
     },
     {
       "name": "Fluent",
-      "bytes": 161948919,
-      "pct": 12.085759822653802
+      "bytes": 162047148,
+      "pct": 12.059013338825126
     },
     {
       "name": "JavaScript",
-      "bytes": 103690089,
-      "pct": 7.738078891675695
+      "bytes": 103790524,
+      "pct": 7.7237478647859295
     },
     {
       "name": "Rust",
-      "bytes": 59363063,
-      "pct": 4.430086512371635
+      "bytes": 62482085,
+      "pct": 4.649710320434676
     },
     {
       "name": "Swift",
       "bytes": 29311172,
-      "pct": 2.1874044427088464
+      "pct": 2.1812405740371164
     },
     {
       "name": "Java",
       "bytes": 17230503,
-      "pct": 1.2858605180409743
+      "pct": 1.2822371024491364
     },
     {
       "name": "Kotlin",
       "bytes": 14880639,
-      "pct": 1.1104972485899411
+      "pct": 1.1073679876873945
     },
     {
       "name": "CSS",
-      "bytes": 11673405,
-      "pct": 0.8711510395606037
+      "bytes": 11680030,
+      "pct": 0.8691892409478114
     },
     {
       "name": "C#",
       "bytes": 6703859,
-      "pct": 0.5002887963638466
+      "pct": 0.4988790367517167
     },
     {
       "name": "C",
       "bytes": 4492404,
-      "pct": 0.3352545735135733
+      "pct": 0.3343098624567669
     },
     {
       "name": "Shell",
-      "bytes": 4384101,
-      "pct": 0.327172246974099
+      "bytes": 4419740,
+      "pct": 0.3289024476638056
     },
     {
       "name": "HCL",
       "bytes": 2651225,
-      "pct": 0.1978529327868828
+      "pct": 0.19729540466350354
     },
     {
       "name": "TeX",
       "bytes": 2439342,
-      "pct": 0.1820407429660705
+      "pct": 0.1815277718800479
     },
     {
       "name": "PLpgSQL",
       "bytes": 1579101,
-      "pct": 0.11784354930897958
+      "pct": 0.1175114789576679
     },
     {
       "name": "MATLAB",
       "bytes": 359435,
-      "pct": 0.02682355096087779
+      "pct": 0.02674796510112359
     },
     {
       "name": "BibTeX Style",
       "bytes": 312972,
-      "pct": 0.023356157278305794
+      "pct": 0.023290342158189526
     },
     {
       "name": "MDX",
       "bytes": 309146,
-      "pct": 0.023070634427230306
+      "pct": 0.023005623879566412
     },
     {
       "name": "Astro",
       "bytes": 303178,
-      "pct": 0.02262526057066509
+      "pct": 0.022561505038264075
     },
     {
       "name": "C++",
       "bytes": 264409,
-      "pct": 0.019732046923685048
+      "pct": 0.019676444153805244
     },
     {
       "name": "Dockerfile",
       "bytes": 182134,
-      "pct": 0.013592111593774995
+      "pct": 0.01355381049627344
     },
     {
       "name": "Makefile",
       "bytes": 154010,
-      "pct": 0.01149330222010875
+      "pct": 0.011460915339975362
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 142460,
-      "pct": 0.010631360523840611
+      "pct": 0.010601402501999157
     },
     {
       "name": "Go Template",
       "bytes": 101988,
-      "pct": 0.007611057118527701
+      "pct": 0.007589609984373789
     },
     {
       "name": "PowerShell",
       "bytes": 67747,
-      "pct": 0.005055754467279446
+      "pct": 0.00504150789908
     },
     {
       "name": "Go",
       "bytes": 53058,
-      "pct": 0.0039595586597917665
+      "pct": 0.003948401052583681
     },
     {
       "name": "Jinja",
       "bytes": 40813,
-      "pct": 0.00304575120777416
+      "pct": 0.003037168610937046
     },
     {
       "name": "CMake",
       "bytes": 37496,
-      "pct": 0.002798213492923821
+      "pct": 0.0027903284305416283
     },
     {
       "name": "Ruby",
       "bytes": 18028,
-      "pct": 0.0013453753160451954
+      "pct": 0.0013415841942021676
     },
     {
       "name": "Roff",
       "bytes": 17917,
-      "pct": 0.0013370917205226185
+      "pct": 0.0013333239409540846
     },
     {
       "name": "Lua",
       "bytes": 7303,
-      "pct": 0.0005450008837962093
+      "pct": 0.0005434651303671195
     },
     {
       "name": "Mako",
       "bytes": 4368,
-      "pct": 0.0003259706778614052
+      "pct": 0.0003250521278164559
     },
     {
       "name": "Julia",
       "bytes": 4212,
-      "pct": 0.0003143288679377836
+      "pct": 0.0003134431232515825
     },
     {
       "name": "Emacs Lisp",
       "bytes": 3984,
-      "pct": 0.00029731391497249046
+      "pct": 0.0002964761165798444
     },
     {
       "name": "Dart",
       "bytes": 2964,
-      "pct": 0.0002211943885488107
+      "pct": 0.00022057108673259512
     },
     {
       "name": "Haskell",
       "bytes": 2504,
-      "pct": 0.0001868659746714649
+      "pct": 0.00018633940660540423
     },
     {
       "name": "Elixir",
       "bytes": 2346,
-      "pct": 0.00017507491077446352
+      "pct": 0.00017458156864867347
     },
     {
       "name": "NSIS",
       "bytes": 2298,
-      "pct": 0.00017149281541334918
+      "pct": 0.000171009567244097
     },
     {
       "name": "Smarty",
       "bytes": 2278,
-      "pct": 0.00017000027567955152
+      "pct": 0.0001695212333255235
     },
     {
       "name": "Wolfram Language",
       "bytes": 2265,
-      "pct": 0.00016903012485258305
+      "pct": 0.00016855381627845073
     },
     {
       "name": "Vim Script",
       "bytes": 2239,
-      "pct": 0.00016708982319864612
+      "pct": 0.00016661898218430516
     },
     {
       "name": "Nix",
       "bytes": 1744,
-      "pct": 0.00013014946478715446
+      "pct": 0.00012978271769961062
     },
     {
       "name": "Tcl",
       "bytes": 1619,
-      "pct": 0.0001208210914509192
+      "pct": 0.00012048063070852614
+    },
+    {
+      "name": "Mermaid",
+      "bytes": 1442,
+      "pct": 0.00010730887552915052
     },
     {
       "name": "Fortran",
       "bytes": 497,
-      "pct": 0.000037089612384871426
+      "pct": 0.00003698509787655188
     },
     {
       "name": "Standard ML",
       "bytes": 347,
-      "pct": 0.000025895564381389105
+      "pct": 0.000025822593487250505
     }
   ],
   "days": [
@@ -1714,7 +1719,11 @@
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 352
+      "contributionCount": 1922
+    },
+    {
+      "date": "2026-12-02",
+      "contributionCount": 292
     }
   ],
   "products": [
@@ -1811,7 +1820,7 @@
     {
       "name": "kshana",
       "desc": "Open, validated, reproducible PNT-resilience simulator spanning the full positioning, navigation & timing stack — orbit, clocks, INS, GNSS, integrity, resilience, lunar/cislunar & deep-space nav — plus quantum-vs-classical models. Runs as a Rust lib/CLI, Python, in-browser (WASM), an MCP server / Claude Code plugin, and a JetBrains plugin.",
-      "stars": 11,
+      "stars": 12,
       "forks": 6,
       "lang": "Fluent",
       "license": "AGPL-3.0",
@@ -1841,7 +1850,7 @@
     {
       "name": "SetuHQ",
       "desc": "Open exoplanet observatory: searches public TESS light curves for transit dips, has every candidate reviewed by AI Sentinels and deterministic Probes, and explains every verdict. Frozen real-TOI benchmark, public leaderboard, 3D galaxy of every known exoplanet, MCP server. Candidates, never claims.",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "lang": "HTML",
       "license": "AGPL-3.0",
