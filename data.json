@@ -1,255 +1,255 @@
 {
-  "generatedAt": "2026-12-02T04:30:56.201Z",
+  "generatedAt": "2026-12-03T04:30:26.189Z",
   "user": "ashfordeOU",
   "createdAt": "2025-10-08T12:45:20Z",
-  "contributions": 107248,
-  "private": 94682,
-  "public": 12566,
-  "commits": 12275,
-  "prs": 264,
-  "activeDays": 284,
-  "spanDays": 368,
-  "streak": 116,
-  "peakDay": 4619,
-  "repos": 86,
-  "publicRepos": 13,
-  "sourceMB": 1343.8,
+  "contributions": 113191,
+  "private": 106269,
+  "public": 6922,
+  "commits": 6872,
+  "prs": 28,
+  "activeDays": 285,
+  "spanDays": 369,
+  "streak": 117,
+  "peakDay": 4627,
+  "repos": 104,
+  "publicRepos": 9,
+  "sourceMB": 1581.5,
   "languages": 47,
   "langs": [
     {
       "name": "HTML",
-      "bytes": 376370802,
-      "pct": 28.00827152886585
-    },
-    {
-      "name": "Python",
-      "bytes": 297086737,
-      "pct": 22.10821337177148
-    },
-    {
-      "name": "TypeScript",
-      "bytes": 244211954,
-      "pct": 18.173446722965764
+      "bytes": 418287166,
+      "pct": 26.44844259482472
     },
     {
       "name": "Fluent",
-      "bytes": 162047148,
-      "pct": 12.059013338825126
+      "bytes": 322595130,
+      "pct": 20.39780196644861
+    },
+    {
+      "name": "Python",
+      "bytes": 298807904,
+      "pct": 18.893727415542784
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 244244580,
+      "pct": 15.443669512984947
     },
     {
       "name": "JavaScript",
-      "bytes": 103790524,
-      "pct": 7.7237478647859295
+      "bytes": 107028834,
+      "pct": 6.767470298240094
     },
     {
       "name": "Rust",
-      "bytes": 62482085,
-      "pct": 4.649710320434676
+      "bytes": 91501673,
+      "pct": 5.785682522401184
     },
     {
       "name": "Swift",
       "bytes": 29311172,
-      "pct": 2.1812405740371164
+      "pct": 1.853355572542318
     },
     {
       "name": "Java",
-      "bytes": 17230503,
-      "pct": 1.2822371024491364
+      "bytes": 17374616,
+      "pct": 1.0986029963040345
     },
     {
       "name": "Kotlin",
-      "bytes": 14880639,
-      "pct": 1.1073679876873945
+      "bytes": 14943761,
+      "pct": 0.9448991914786131
     },
     {
       "name": "CSS",
-      "bytes": 11680030,
-      "pct": 0.8691892409478114
+      "bytes": 12234627,
+      "pct": 0.773599708958301
     },
     {
       "name": "C#",
       "bytes": 6703859,
-      "pct": 0.4988790367517167
-    },
-    {
-      "name": "C",
-      "bytes": 4492404,
-      "pct": 0.3343098624567669
+      "pct": 0.4238873298955078
     },
     {
       "name": "Shell",
-      "bytes": 4419740,
-      "pct": 0.3289024476638056
+      "bytes": 4649912,
+      "pct": 0.29401554864579943
+    },
+    {
+      "name": "C",
+      "bytes": 4514678,
+      "pct": 0.2854646559180304
     },
     {
       "name": "HCL",
       "bytes": 2651225,
-      "pct": 0.19729540466350354
+      "pct": 0.16763787636378058
     },
     {
       "name": "TeX",
-      "bytes": 2439342,
-      "pct": 0.1815277718800479
+      "bytes": 2520869,
+      "pct": 0.1593954212680128
     },
     {
       "name": "PLpgSQL",
       "bytes": 1579101,
-      "pct": 0.1175114789576679
+      "pct": 0.09984710396285576
     },
     {
       "name": "MATLAB",
-      "bytes": 359435,
-      "pct": 0.02674796510112359
+      "bytes": 374250,
+      "pct": 0.02366395731374926
     },
     {
       "name": "BibTeX Style",
       "bytes": 312972,
-      "pct": 0.023290342158189526
+      "pct": 0.01978932811863389
     },
     {
       "name": "MDX",
       "bytes": 309146,
-      "pct": 0.023005623879566412
+      "pct": 0.019547408811533277
     },
     {
       "name": "Astro",
       "bytes": 303178,
-      "pct": 0.022561505038264075
+      "pct": 0.01917005010145056
     },
     {
       "name": "C++",
-      "bytes": 264409,
-      "pct": 0.019676444153805244
+      "bytes": 289020,
+      "pct": 0.018274834850553937
+    },
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 253972,
+      "pct": 0.016058737653674087
     },
     {
       "name": "Dockerfile",
-      "bytes": 182134,
-      "pct": 0.01355381049627344
+      "bytes": 188658,
+      "pct": 0.01192891077861672
     },
     {
       "name": "Makefile",
       "bytes": 154010,
-      "pct": 0.011460915339975362
-    },
-    {
-      "name": "Jupyter Notebook",
-      "bytes": 142460,
-      "pct": 0.010601402501999157
+      "pct": 0.00973810572048236
     },
     {
       "name": "Go Template",
-      "bytes": 101988,
-      "pct": 0.007589609984373789
+      "bytes": 102555,
+      "pct": 0.006484588222609366
     },
     {
       "name": "PowerShell",
       "bytes": 67747,
-      "pct": 0.00504150789908
+      "pct": 0.00428366630897681
     },
     {
       "name": "Go",
-      "bytes": 53058,
-      "pct": 0.003948401052583681
+      "bytes": 55112,
+      "pct": 0.0034847508763536385
     },
     {
       "name": "Jinja",
       "bytes": 40813,
-      "pct": 0.003037168610937046
+      "pct": 0.0025806201465492277
     },
     {
       "name": "CMake",
-      "bytes": 37496,
-      "pct": 0.0027903284305416283
+      "bytes": 40056,
+      "pct": 0.0025327547739733875
     },
     {
       "name": "Ruby",
       "bytes": 18028,
-      "pct": 0.0013415841942021676
+      "pct": 0.001139916693259243
     },
     {
       "name": "Roff",
       "bytes": 17917,
-      "pct": 0.0013333239409540846
+      "pct": 0.0011328981247573694
     },
     {
       "name": "Lua",
       "bytes": 7303,
-      "pct": 0.0005434651303671195
+      "pct": 0.00046177122314578715
     },
     {
       "name": "Mako",
       "bytes": 4368,
-      "pct": 0.0003250521278164559
+      "pct": 0.0002761901551007529
     },
     {
       "name": "Julia",
       "bytes": 4212,
-      "pct": 0.0003134431232515825
+      "pct": 0.0002663262209900117
     },
     {
       "name": "Emacs Lisp",
       "bytes": 3984,
-      "pct": 0.0002964761165798444
+      "pct": 0.0002519097019050823
     },
     {
       "name": "Dart",
       "bytes": 2964,
-      "pct": 0.00022057108673259512
+      "pct": 0.00018741474810408232
     },
     {
       "name": "Haskell",
       "bytes": 2504,
-      "pct": 0.00018633940660540423
+      "pct": 0.00015832878854676858
     },
     {
       "name": "Elixir",
       "bytes": 2346,
-      "pct": 0.00017458156864867347
+      "pct": 0.00014833839374229997
     },
     {
       "name": "NSIS",
       "bytes": 2298,
-      "pct": 0.000171009567244097
+      "pct": 0.00014530333709284114
     },
     {
       "name": "Smarty",
       "bytes": 2278,
-      "pct": 0.0001695212333255235
+      "pct": 0.00014403873015556663
     },
     {
       "name": "Wolfram Language",
       "bytes": 2265,
-      "pct": 0.00016855381627845073
+      "pct": 0.0001432167356463382
     },
     {
       "name": "Vim Script",
       "bytes": 2239,
-      "pct": 0.00016661898218430516
+      "pct": 0.00014157274662788134
     },
     {
       "name": "Nix",
       "bytes": 1744,
-      "pct": 0.00012978271769961062
+      "pct": 0.00011027372493033723
     },
     {
       "name": "Tcl",
       "bytes": 1619,
-      "pct": 0.00012048063070852614
+      "pct": 0.00010236993157237155
     },
     {
       "name": "Mermaid",
       "bytes": 1442,
-      "pct": 0.00010730887552915052
+      "pct": 0.00009117816017749213
     },
     {
       "name": "Fortran",
       "bytes": 497,
-      "pct": 0.00003698509787655188
+      "pct": 0.00003142548239127156
     },
     {
       "name": "Standard ML",
-      "bytes": 347,
-      "pct": 0.000025822593487250505
+      "bytes": 476,
+      "pct": 0.000030097645107133328
     }
   ],
   "days": [
@@ -503,7 +503,7 @@
     },
     {
       "date": "2026-01-31",
-      "contributionCount": 22
+      "contributionCount": 18
     },
     {
       "date": "2026-02-01",
@@ -515,11 +515,11 @@
     },
     {
       "date": "2026-02-03",
-      "contributionCount": 56
+      "contributionCount": 55
     },
     {
       "date": "2026-02-04",
-      "contributionCount": 16
+      "contributionCount": 15
     },
     {
       "date": "2026-02-05",
@@ -619,11 +619,11 @@
     },
     {
       "date": "2026-03-01",
-      "contributionCount": 111
+      "contributionCount": 110
     },
     {
       "date": "2026-03-02",
-      "contributionCount": 223
+      "contributionCount": 222
     },
     {
       "date": "2026-03-03",
@@ -639,11 +639,11 @@
     },
     {
       "date": "2026-03-06",
-      "contributionCount": 17
+      "contributionCount": 16
     },
     {
       "date": "2026-03-07",
-      "contributionCount": 19
+      "contributionCount": 17
     },
     {
       "date": "2026-03-08",
@@ -659,7 +659,7 @@
     },
     {
       "date": "2026-03-11",
-      "contributionCount": 14
+      "contributionCount": 12
     },
     {
       "date": "2026-03-12",
@@ -687,7 +687,7 @@
     },
     {
       "date": "2026-03-18",
-      "contributionCount": 71
+      "contributionCount": 70
     },
     {
       "date": "2026-03-19",
@@ -739,7 +739,7 @@
     },
     {
       "date": "2026-03-31",
-      "contributionCount": 88
+      "contributionCount": 87
     },
     {
       "date": "2026-04-01",
@@ -807,15 +807,15 @@
     },
     {
       "date": "2026-04-17",
-      "contributionCount": 7
+      "contributionCount": 8
     },
     {
       "date": "2026-04-18",
-      "contributionCount": 223
+      "contributionCount": 225
     },
     {
       "date": "2026-04-19",
-      "contributionCount": 420
+      "contributionCount": 417
     },
     {
       "date": "2026-04-20",
@@ -823,11 +823,11 @@
     },
     {
       "date": "2026-04-21",
-      "contributionCount": 231
+      "contributionCount": 232
     },
     {
       "date": "2026-04-22",
-      "contributionCount": 166
+      "contributionCount": 165
     },
     {
       "date": "2026-04-23",
@@ -987,131 +987,131 @@
     },
     {
       "date": "2026-06-01",
-      "contributionCount": 379
+      "contributionCount": 437
     },
     {
       "date": "2026-06-02",
-      "contributionCount": 520
+      "contributionCount": 588
     },
     {
       "date": "2026-06-03",
-      "contributionCount": 323
+      "contributionCount": 358
     },
     {
       "date": "2026-06-04",
-      "contributionCount": 257
+      "contributionCount": 287
     },
     {
       "date": "2026-06-05",
-      "contributionCount": 247
+      "contributionCount": 280
     },
     {
       "date": "2026-06-06",
-      "contributionCount": 150
+      "contributionCount": 168
     },
     {
       "date": "2026-06-07",
-      "contributionCount": 180
+      "contributionCount": 204
     },
     {
       "date": "2026-06-08",
-      "contributionCount": 329
+      "contributionCount": 365
     },
     {
       "date": "2026-06-09",
-      "contributionCount": 160
+      "contributionCount": 178
     },
     {
       "date": "2026-06-10",
-      "contributionCount": 272
+      "contributionCount": 309
     },
     {
       "date": "2026-06-11",
-      "contributionCount": 66
-    },
-    {
-      "date": "2026-06-12",
-      "contributionCount": 146
-    },
-    {
-      "date": "2026-06-13",
-      "contributionCount": 78
-    },
-    {
-      "date": "2026-06-14",
-      "contributionCount": 186
-    },
-    {
-      "date": "2026-06-15",
-      "contributionCount": 200
-    },
-    {
-      "date": "2026-06-16",
-      "contributionCount": 101
-    },
-    {
-      "date": "2026-06-17",
-      "contributionCount": 109
-    },
-    {
-      "date": "2026-06-18",
-      "contributionCount": 129
-    },
-    {
-      "date": "2026-06-19",
-      "contributionCount": 100
-    },
-    {
-      "date": "2026-06-20",
-      "contributionCount": 68
-    },
-    {
-      "date": "2026-06-21",
-      "contributionCount": 60
-    },
-    {
-      "date": "2026-06-22",
-      "contributionCount": 33
-    },
-    {
-      "date": "2026-06-23",
       "contributionCount": 72
     },
     {
+      "date": "2026-06-12",
+      "contributionCount": 170
+    },
+    {
+      "date": "2026-06-13",
+      "contributionCount": 89
+    },
+    {
+      "date": "2026-06-14",
+      "contributionCount": 223
+    },
+    {
+      "date": "2026-06-15",
+      "contributionCount": 215
+    },
+    {
+      "date": "2026-06-16",
+      "contributionCount": 111
+    },
+    {
+      "date": "2026-06-17",
+      "contributionCount": 123
+    },
+    {
+      "date": "2026-06-18",
+      "contributionCount": 136
+    },
+    {
+      "date": "2026-06-19",
+      "contributionCount": 125
+    },
+    {
+      "date": "2026-06-20",
+      "contributionCount": 77
+    },
+    {
+      "date": "2026-06-21",
+      "contributionCount": 63
+    },
+    {
+      "date": "2026-06-22",
+      "contributionCount": 41
+    },
+    {
+      "date": "2026-06-23",
+      "contributionCount": 81
+    },
+    {
       "date": "2026-06-24",
-      "contributionCount": 91
+      "contributionCount": 98
     },
     {
       "date": "2026-06-25",
-      "contributionCount": 124
+      "contributionCount": 139
     },
     {
       "date": "2026-06-26",
-      "contributionCount": 93
+      "contributionCount": 100
     },
     {
       "date": "2026-06-27",
-      "contributionCount": 68
+      "contributionCount": 76
     },
     {
       "date": "2026-06-28",
-      "contributionCount": 131
+      "contributionCount": 161
     },
     {
       "date": "2026-06-29",
-      "contributionCount": 134
+      "contributionCount": 158
     },
     {
       "date": "2026-06-30",
-      "contributionCount": 35
+      "contributionCount": 39
     },
     {
       "date": "2026-07-01",
-      "contributionCount": 59
+      "contributionCount": 65
     },
     {
       "date": "2026-07-02",
-      "contributionCount": 31
+      "contributionCount": 36
     },
     {
       "date": "2026-07-03",
@@ -1131,47 +1131,47 @@
     },
     {
       "date": "2026-07-07",
-      "contributionCount": 34
+      "contributionCount": 49
     },
     {
       "date": "2026-07-08",
-      "contributionCount": 86
+      "contributionCount": 111
     },
     {
       "date": "2026-07-09",
-      "contributionCount": 70
+      "contributionCount": 82
     },
     {
       "date": "2026-07-10",
-      "contributionCount": 32
+      "contributionCount": 38
     },
     {
       "date": "2026-07-11",
-      "contributionCount": 128
+      "contributionCount": 133
     },
     {
       "date": "2026-07-12",
-      "contributionCount": 226
+      "contributionCount": 228
     },
     {
       "date": "2026-07-13",
-      "contributionCount": 196
+      "contributionCount": 198
     },
     {
       "date": "2026-07-14",
-      "contributionCount": 140
+      "contributionCount": 142
     },
     {
       "date": "2026-07-15",
-      "contributionCount": 28
+      "contributionCount": 30
     },
     {
       "date": "2026-07-16",
-      "contributionCount": 124
+      "contributionCount": 130
     },
     {
       "date": "2026-07-17",
-      "contributionCount": 236
+      "contributionCount": 240
     },
     {
       "date": "2026-07-18",
@@ -1335,7 +1335,7 @@
     },
     {
       "date": "2026-08-27",
-      "contributionCount": 103
+      "contributionCount": 104
     },
     {
       "date": "2026-08-28",
@@ -1355,7 +1355,7 @@
     },
     {
       "date": "2026-09-01",
-      "contributionCount": 12
+      "contributionCount": 13
     },
     {
       "date": "2026-09-02",
@@ -1423,75 +1423,75 @@
     },
     {
       "date": "2026-09-18",
-      "contributionCount": 59
-    },
-    {
-      "date": "2026-09-19",
-      "contributionCount": 48
-    },
-    {
-      "date": "2026-09-20",
-      "contributionCount": 148
-    },
-    {
-      "date": "2026-09-21",
-      "contributionCount": 39
-    },
-    {
-      "date": "2026-09-22",
-      "contributionCount": 80
-    },
-    {
-      "date": "2026-09-23",
-      "contributionCount": 63
-    },
-    {
-      "date": "2026-09-24",
-      "contributionCount": 54
-    },
-    {
-      "date": "2026-09-25",
-      "contributionCount": 45
-    },
-    {
-      "date": "2026-09-26",
-      "contributionCount": 44
-    },
-    {
-      "date": "2026-09-27",
-      "contributionCount": 35
-    },
-    {
-      "date": "2026-09-28",
-      "contributionCount": 147
-    },
-    {
-      "date": "2026-09-29",
-      "contributionCount": 240
-    },
-    {
-      "date": "2026-09-30",
-      "contributionCount": 238
-    },
-    {
-      "date": "2026-10-01",
-      "contributionCount": 456
-    },
-    {
-      "date": "2026-10-02",
-      "contributionCount": 464
-    },
-    {
-      "date": "2026-10-03",
       "contributionCount": 61
     },
     {
+      "date": "2026-09-19",
+      "contributionCount": 64
+    },
+    {
+      "date": "2026-09-20",
+      "contributionCount": 209
+    },
+    {
+      "date": "2026-09-21",
+      "contributionCount": 54
+    },
+    {
+      "date": "2026-09-22",
+      "contributionCount": 84
+    },
+    {
+      "date": "2026-09-23",
+      "contributionCount": 67
+    },
+    {
+      "date": "2026-09-24",
+      "contributionCount": 60
+    },
+    {
+      "date": "2026-09-25",
+      "contributionCount": 59
+    },
+    {
+      "date": "2026-09-26",
+      "contributionCount": 52
+    },
+    {
+      "date": "2026-09-27",
+      "contributionCount": 37
+    },
+    {
+      "date": "2026-09-28",
+      "contributionCount": 186
+    },
+    {
+      "date": "2026-09-29",
+      "contributionCount": 328
+    },
+    {
+      "date": "2026-09-30",
+      "contributionCount": 287
+    },
+    {
+      "date": "2026-10-01",
+      "contributionCount": 622
+    },
+    {
+      "date": "2026-10-02",
+      "contributionCount": 748
+    },
+    {
+      "date": "2026-10-03",
+      "contributionCount": 68
+    },
+    {
       "date": "2026-10-04",
-      "contributionCount": 136
+      "contributionCount": 151
     },
     {
       "date": "2026-10-05",
-      "contributionCount": 380
+      "contributionCount": 385
     },
     {
       "date": "2026-10-06",
@@ -1499,107 +1499,107 @@
     },
     {
       "date": "2026-10-07",
-      "contributionCount": 642
+      "contributionCount": 745
     },
     {
       "date": "2026-10-08",
-      "contributionCount": 438
+      "contributionCount": 562
     },
     {
       "date": "2026-10-09",
-      "contributionCount": 406
+      "contributionCount": 519
     },
     {
       "date": "2026-10-10",
-      "contributionCount": 1036
+      "contributionCount": 1222
     },
     {
       "date": "2026-10-11",
-      "contributionCount": 2025
+      "contributionCount": 2084
     },
     {
       "date": "2026-10-12",
-      "contributionCount": 1127
+      "contributionCount": 1387
     },
     {
       "date": "2026-10-13",
-      "contributionCount": 1762
+      "contributionCount": 2055
     },
     {
       "date": "2026-10-14",
-      "contributionCount": 969
+      "contributionCount": 1072
     },
     {
       "date": "2026-10-15",
-      "contributionCount": 486
+      "contributionCount": 499
     },
     {
       "date": "2026-10-16",
-      "contributionCount": 830
+      "contributionCount": 844
     },
     {
       "date": "2026-10-17",
-      "contributionCount": 1162
+      "contributionCount": 1182
     },
     {
       "date": "2026-10-18",
-      "contributionCount": 831
+      "contributionCount": 908
     },
     {
       "date": "2026-10-19",
-      "contributionCount": 755
+      "contributionCount": 826
     },
     {
       "date": "2026-10-20",
-      "contributionCount": 638
+      "contributionCount": 665
     },
     {
       "date": "2026-10-21",
-      "contributionCount": 443
+      "contributionCount": 457
     },
     {
       "date": "2026-10-22",
-      "contributionCount": 474
+      "contributionCount": 490
     },
     {
       "date": "2026-10-23",
-      "contributionCount": 333
+      "contributionCount": 336
     },
     {
       "date": "2026-10-24",
-      "contributionCount": 512
+      "contributionCount": 572
     },
     {
       "date": "2026-10-25",
-      "contributionCount": 1128
+      "contributionCount": 1357
     },
     {
       "date": "2026-10-26",
-      "contributionCount": 1253
+      "contributionCount": 1529
     },
     {
       "date": "2026-10-27",
-      "contributionCount": 2059
+      "contributionCount": 2289
     },
     {
       "date": "2026-10-28",
-      "contributionCount": 2240
+      "contributionCount": 2325
     },
     {
       "date": "2026-10-29",
-      "contributionCount": 1438
+      "contributionCount": 1440
     },
     {
       "date": "2026-10-30",
-      "contributionCount": 2162
+      "contributionCount": 2173
     },
     {
       "date": "2026-10-31",
-      "contributionCount": 3713
+      "contributionCount": 3714
     },
     {
       "date": "2026-11-01",
-      "contributionCount": 4619
+      "contributionCount": 4627
     },
     {
       "date": "2026-11-02",
@@ -1607,11 +1607,11 @@
     },
     {
       "date": "2026-11-03",
-      "contributionCount": 3671
+      "contributionCount": 3707
     },
     {
       "date": "2026-11-04",
-      "contributionCount": 2877
+      "contributionCount": 2885
     },
     {
       "date": "2026-11-05",
@@ -1619,31 +1619,31 @@
     },
     {
       "date": "2026-11-06",
-      "contributionCount": 1222
+      "contributionCount": 1256
     },
     {
       "date": "2026-11-07",
-      "contributionCount": 1645
+      "contributionCount": 1707
     },
     {
       "date": "2026-11-08",
-      "contributionCount": 1752
+      "contributionCount": 1890
     },
     {
       "date": "2026-11-09",
-      "contributionCount": 1352
+      "contributionCount": 1427
     },
     {
       "date": "2026-11-10",
-      "contributionCount": 1764
+      "contributionCount": 1809
     },
     {
       "date": "2026-11-11",
-      "contributionCount": 1637
+      "contributionCount": 1672
     },
     {
       "date": "2026-11-12",
-      "contributionCount": 2127
+      "contributionCount": 2162
     },
     {
       "date": "2026-11-13",
@@ -1719,11 +1719,15 @@
     },
     {
       "date": "2026-12-01",
-      "contributionCount": 1922
+      "contributionCount": 1925
     },
     {
       "date": "2026-12-02",
-      "contributionCount": 292
+      "contributionCount": 1633
+    },
+    {
+      "date": "2026-12-03",
+      "contributionCount": 239
     }
   ],
   "products": [
@@ -1748,26 +1752,6 @@
       "version": "v1.31.0"
     },
     {
-      "name": "aero-harness-records",
-      "desc": "Aero Harness: the operator's public records. Every proof dated, every gate scheduled for weekly re-proof, nothing rewritten.",
-      "stars": 0,
-      "forks": 0,
-      "lang": "Python",
-      "license": "CC-BY-4.0",
-      "homepage": null,
-      "version": "verifier-2026-09-26"
-    },
-    {
-      "name": "arcs-conformance",
-      "desc": "ARCS-1, the aerospace profile of TRACE (Trust, Runtime Attestation and Compliance Evidence), in its one canonical copy, with the conformance suite that grades any implementation against it. Python 3.9+, stdlib only, offline.",
-      "stars": 0,
-      "forks": 0,
-      "lang": "Python",
-      "license": "Apache-2.0",
-      "homepage": "https://github.com/ashfordeOU/arcs-conformance/tree/main/spec",
-      "version": "v2.1.0"
-    },
-    {
       "name": "ashforde-enhancer",
       "desc": null,
       "stars": 0,
@@ -1776,16 +1760,6 @@
       "license": "NOASSERTION",
       "homepage": null,
       "version": "v1.2.0"
-    },
-    {
-      "name": "glance-site",
-      "desc": null,
-      "stars": 0,
-      "forks": 0,
-      "lang": "HTML",
-      "license": null,
-      "homepage": null,
-      "version": null
     },
     {
       "name": "grasp",
@@ -1819,12 +1793,12 @@
     },
     {
       "name": "kshana",
-      "desc": "Open, validated, reproducible PNT-resilience simulator spanning the full positioning, navigation & timing stack — orbit, clocks, INS, GNSS, integrity, resilience, lunar/cislunar & deep-space nav — plus quantum-vs-classical models. Runs as a Rust lib/CLI, Python, in-browser (WASM), an MCP server / Claude Code plugin, and a JetBrains plugin.",
-      "stars": 12,
-      "forks": 6,
+      "desc": "Open-source, reproducible simulator for PNT (positioning, navigation and timing) resilience, with modelled quantum-sensor performance. Rust engine; Python, WebAssembly and CLI.",
+      "stars": 0,
+      "forks": 0,
       "lang": "Fluent",
       "license": "AGPL-3.0",
-      "homepage": "https://kshana.dev",
+      "homepage": "http://kshana.dev",
       "version": "v0.41.0"
     },
     {
@@ -1846,16 +1820,6 @@
       "license": null,
       "homepage": null,
       "version": null
-    },
-    {
-      "name": "SetuHQ",
-      "desc": "Open exoplanet observatory: searches public TESS light curves for transit dips, has every candidate reviewed by AI Sentinels and deterministic Probes, and explains every verdict. Frozen real-TOI benchmark, public leaderboard, 3D galaxy of every known exoplanet, MCP server. Candidates, never claims.",
-      "stars": 1,
-      "forks": 0,
-      "lang": "HTML",
-      "license": "AGPL-3.0",
-      "homepage": "https://setuhq.com",
-      "version": "v0.1.0"
     }
   ],
   "papers": [
